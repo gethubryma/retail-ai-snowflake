@@ -1,0 +1,7 @@
+pandas>=2.2.2,<3
+faker
+requests
+snowflake-connector-python<5
+snowflake-snowpark-python
+streamlit
+pytest

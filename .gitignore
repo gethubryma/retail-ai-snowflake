@@ -1,0 +1,28 @@
+
+# Informations confidentielles
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+*.key
+.streamlit/secrets.toml
+
+# Fichiers Python temporaires
+__pycache__/
+*.pyc
+*.pyo
+
+# Fichiers de tests
+.pytest_cache/
+
+# Fichiers de configuration locale
+.vscode/
+
+# Fichiers temporaires
+*.log
+*.tmp
+
+# Fichiers système
+.DS_Store
+Thumbs.db
